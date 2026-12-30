@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master - Gaming Website</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎮 QUIZ MASTER</h1>
+            <p>Challenge Your Brain!</p>
+        </header>
+
+        <section class="welcome-box" id="home">
+
+            <h2>Welcome Player!</h2>
+            <p>Enter your name to start the game.</p>
+
+            <input
+                type="text"
+                id="playerName"
+                placeholder="Enter Your Name"
+            >
+
+            <h3>Select Category</h3>
+
+            <select id="category">
+                <option value="General Knowledge">General Knowledge</option>
+                <option value="Science">Science</option>
+                <option value="Computer">Computer</option>
+                <option value="Sports">Sports</option>
+            </select>
+
+            <h3>Select Difficulty</h3>
+
+            <select id="difficulty">
+                <option value="Easy">Easy</option>
+                <option value="Medium">Medium</option>
+                <option value="Hard">Hard</option>
+            </select>
+
+            <button id="startBtn">START GAME 🚀</button>
+
+        </section>
+
+        <!-- Quiz Section -->
+
+        <section class="quiz-box" id="quizBox" hidden>
+
+            <div class="quiz-info">
+                <span id="questionNumber">Question 1</span>
+                <span id="timer">⏱ 15</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="question">Question appears here</h2>
+
+            <div id="options"></div>
+
+            <button id="nextBtn" hidden>Next Question ➜</button>
+
+        </section>
+
+        <!-- Result Section -->
+
+        <section class="result-box" id="resultBox" hidden>
+
+            <h2>🏆 GAME COMPLETED!</h2>
+
+            <h3 id="resultName"></h3>
+
+            <h1 id="finalScore">0 / 10</h1>
+
+            <p id="resultMessage"></p>
+
+            <button id="restartBtn">PLAY AGAIN 🔄</button>
+
+        </section>
+
+    </div>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+</html>
